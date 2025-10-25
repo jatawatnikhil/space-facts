@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+
+body {
+    background-image: url(bg.png);
+    background-size: cover;
+    font-family: 'BBH Sans Bartle', sans-serif;
+    color: white;
+    
+}
+
+h1 {
+    text-align: center;
+    margin-top: 50px;
+    text-shadow: 0 0 70px #0f67ff;
+}
+
+h2 {
+    margin-top: 20px;
+
+}
+
+p {
+    font-size: 20px;
+    text-align: center;
+    margin: 0 20px;
+}
+
+.p1 {
+    background-color: black;
+}
+
+.p2 {
+    background-color: darkblue;
+}
+
+.p3 {
+    background-color: darkgreen;
+}
+
+.p1:hover {
+    background-color: rgb(242, 117, 117);
+    cursor: pointer;
+}
+
+.p2:hover {
+    background-color: rgb(112, 112, 133);
+    cursor: pointer;
+}
+
+.p3:hover {
+    background-color: rgb(109, 114, 49);
+    cursor: pointer;
+}

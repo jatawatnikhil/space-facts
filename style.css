@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+
+body {
+    background-image: url(image.png);
+    background-size: cover;
+
+    
+}
+*{
+    color: white;
+}
+
+h1{
+    font-family: 'BBH Sans Bartle', sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    text-shadow:  0 0 50px #151415, 0 0 70px #ff00de;
+}
+
+.facts {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    margin-top: 70px;
+}
+#btns {
+    background-color: #000000;
+    font-family: 'BBH Sans Bartle', sans-serif;
+    padding: 15px 32px;
+    font-size: 36px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition-duration: 0.2s;
+    border: 2px solid white;
+}
+#btns:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 40px #ff00de;
+
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #000000;
+    text-align: center;
+    font-family: 'BBH Sans Bartle', sans-serif;
+    border-top: 2px solid white;
+}
+footer a {
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}

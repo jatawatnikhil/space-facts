@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap');
+
+body {
+    background-image: url(bg2.png);
+    background-size: cover;
+    font-family: "Bitcount Grid Single", system-ui;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 50px;
+    text-shadow: 0 0 70px #0f67ff;
+}
+
+h2 {
+    margin-top: 20px;
+
+}
+
+p {
+    font-size: 30px;
+    text-align: center;
+    margin: 0 20px;
+}
+
+.p1 {
+    background-color: rgb(120, 43, 167);
+}
+
+.p2 {
+    background-color: rgb(219, 121, 219);
+}
+
+.p3 {
+    background-color: rgb(255, 162, 0);
+}
+
+.p1:hover {
+    background-color: rgb(42, 212, 62);
+    cursor: pointer;
+}
+
+.p2:hover {
+    background-color: rgb(0, 0, 255);
+    cursor: pointer;
+}
+
+.p3:hover {
+    background-color: rgb(255, 19, 161);
+    cursor: pointer;
+}

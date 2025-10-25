@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+
+body {
+    background-image: url(galaxy.png);
+    background-size: cover;
+    font-family: "DM Serif Display", serif;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 50px;
+    text-shadow: 0 0 70px #0f67ff;
+}
+
+h2 {
+    margin-top: 20px;
+
+}
+
+p {
+    font-size: 30px;
+    text-align: center;
+    margin: 0 20px;
+}
+
+.p1 {
+    background-color: rgb(17, 168, 57);
+}
+
+.p2 {
+    background-color: rgb(178, 40, 40);
+}
+
+.p3 {
+    background-color: rgb(1, 106, 96);
+}
+
+.p1:hover {
+    background-color: rgb(100, 184, 207);
+    cursor: pointer;
+}
+
+.p2:hover {
+    background-color: rgb(135, 74, 189);
+    cursor: pointer;
+}
+
+.p3:hover {
+    background-color: rgb(214, 71, 214);
+    cursor: pointer;
+}
